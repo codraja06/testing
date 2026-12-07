@@ -26,10 +26,6 @@ class App(tk.Tk):
         self.status = tk.StringVar()
         ttk.Label(main, textvariable=self.status).pack(anchor="w", pady=(16, 0))
 
-    def submit(self):
-        name = self.name.get().strip()
-        self.status.set(f"Hello, {name}!" if name else "Please enter your name.")
-
-
+    
 if __name__ == "__main__":
     App().mainloop()
